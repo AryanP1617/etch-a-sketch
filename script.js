@@ -7,7 +7,7 @@ function darkenbackgroundcolor()
 {
   r = Math.max(0, r - darkenAmount);
   g = Math.max(0, g - darkenAmount);
-  b = Math.max(0, b - darkenAmount);
+  
 
   const newcolor=`rgb(${r},${g},${b})`
   return newcolor
@@ -34,6 +34,17 @@ box.addEventListener('mouseover',(e)=>{
        else
        {
              e.target.style.backgroundColor = ''
+             r=Math.min(255,r+darkenAmount)
+             g=Math.min(115,g+darkenAmount)
+             
        }
     }
+})
+
+
+document.getElementById('reset').addEventListener('click',()=>{
+       document.querySelectorAll('.cell').forEach(cell => cell.style.backgroundColor = '');
+       r=255
+       g=115
+       b=0
 })

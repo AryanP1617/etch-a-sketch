@@ -5,9 +5,11 @@ body,html{
 
 .main-wrapper{
     display: flex;
+    flex-direction: column;
     align-items: center;
     justify-content: center;
     height: 100vh;
+    gap:10px;
 }
 
 .box{
@@ -30,3 +32,11 @@ body,html{
     
 }
 
+
+#reset{
+    padding: 10px 15px;
+    border-radius: 10px;
+    border: 1px solid black;
+    background-color: white;
+    cursor: pointer;
+}
