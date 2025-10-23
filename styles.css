@@ -1,0 +1,32 @@
+body,html{
+    margin:0;
+    padding: 0;
+}
+
+.main-wrapper{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+}
+
+.box{
+    display: grid;
+    grid-template-columns: repeat(8,1fr);
+    grid-template-rows: repeat(8,1fr);
+    border: 2px solid black;
+    width: 400px;
+    height: 400px;
+}
+
+.cell
+{
+    border: 1px solid gray;
+}
+
+.cell:hover
+{
+    cursor: pointer;
+    
+}
+
